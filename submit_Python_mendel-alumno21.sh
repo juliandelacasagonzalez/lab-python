@@ -1,6 +1,7 @@
 #!/bin/bash
+#SBATCH --mem=8G
 #SBATCH -p hpc-bio-mendel
-#SBATCH --chdir=/home/alumno21/practica3/lab-git
+#SBATCH --chdir=/home/alumno21/practica3/lab-python
 #SBATCH -J reduc_numba_alumno21
 #SBATCH --cpus-per-task=1
 #SBATCH --output=salida_python_numba-%j.out

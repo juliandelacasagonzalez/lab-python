@@ -1,0 +1,57 @@
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+=== Ejecucion con ipython para 10**7 (10000000) ===
+/nas/hdd-0/modules/anaconda3-2025/lib/python3.13/site-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+Numero de elementos (value): 10000000
+Time taken by reduction operation: 0.5378861427307129 seconds
+517 ms ± 3.31 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+ 	 Computing the sum of numbers in the range [0, value): 49999995000000
+
+Tiempo lista con bucle for (time): 0.40384888648986816 segundos
+415 ms ± 6.07 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+Tiempo lista con sum() (time): 0.0778806209564209 segundos
+78.6 ms ± 878 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+
+Resultado lista (for): 49999995000000 | Resultado lista (sum): 49999995000000
+Tiempo array NumPy con bucle for (time): 0.9417455196380615 segundos
+889 ms ± 9.08 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+Tiempo array NumPy con np.sum() (time): 0.006664752960205078 segundos
+6.26 ms ± 1.23 μs per loop (mean ± std. dev. of 2 runs, 100 loops each)
+
+Resultado NumPy (for): 49999995000000 | Resultado NumPy (np.sum): 49999995000000
+1.a llamada suma_numba_for (incluye compilacion): 1.339491 s | suma=49999995000000
+1.a llamada suma_numba_np (incluye compilacion): 0.186890 s | suma=49999995000000
+Media 10 ejecuciones ya compiladas suma_numba_for: 0.006070 s
+Media 10 ejecuciones ya compiladas suma_numba_np: 0.006063 s
+
+=== Ejecucion con ipython para 10**8 (100000000) ===
+/nas/hdd-0/modules/anaconda3-2025/lib/python3.13/site-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+Numero de elementos (value): 100000000
+Time taken by reduction operation: 5.948978662490845 seconds
+5.49 s ± 16.5 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+ 	 Computing the sum of numbers in the range [0, value): 4999999950000000
+
+Tiempo lista con bucle for (time): 4.211688995361328 segundos
+4.24 s ± 27.5 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+Tiempo lista con sum() (time): 0.8330106735229492 segundos
+777 ms ± 3.31 μs per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+Resultado lista (for): 4999999950000000 | Resultado lista (sum): 4999999950000000
+Tiempo array NumPy con bucle for (time): 9.50791072845459 segundos
+9.13 s ± 376 ms per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+Tiempo array NumPy con np.sum() (time): 0.0657205581665039 segundos
+65.4 ms ± 27.3 μs per loop (mean ± std. dev. of 2 runs, 10 loops each)
+
+Resultado NumPy (for): 4999999950000000 | Resultado NumPy (np.sum): 4999999950000000
+1.a llamada suma_numba_for (incluye compilacion): 1.491710 s | suma=4999999950000000
+1.a llamada suma_numba_np (incluye compilacion): 0.239042 s | suma=4999999950000000
+Media 10 ejecuciones ya compiladas suma_numba_for: 0.064014 s
+Media 10 ejecuciones ya compiladas suma_numba_np: 0.064016 s

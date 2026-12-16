@@ -7,4 +7,4 @@
 
 module load anaconda/2025.06
 
-ipython -c "%run kmers-optimizado-alumno21.ipynb" SEQ_LEN=1000000 K_LIST=6,10 N_SEQS=1000 LENS_LIST=1000,3000
+ipython -c "%run kmers-optimizado-alumno21.ipynb SEQ_LEN=1000000 K_LIST=6,10 N_SEQS=1000 LENS_LIST=1000,3000"
